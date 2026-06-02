@@ -5,16 +5,16 @@ edition = "2021"
 
 [dependencies]
 # Pingora HTTP proxy
-pingora-core = "0.6"
-pingora-proxy = "0.6"
-pingora-http = "0.6"
+pingora-core = "0.8"
+pingora-proxy = "0.8"
+pingora-http = "0.8"
 
 # Kubernetes
-kube = { version = "2.0", features = ["runtime", "derive"] }
-k8s-openapi = { version = "0.26", features = ["v1_32"] }
+kube = { version = "3.1", features = ["runtime", "derive"] }
+k8s-openapi = { version = "0.27", features = ["v1_32"] }
 
 # Serialization (for CRD)
-schemars = "1.1"
+schemars = "1.2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
